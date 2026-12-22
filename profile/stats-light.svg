@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Shudipto Trafder&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 164, Total Commits  (last year) : 1739, Total PRs: 287, Total Issues: 63, Contributed to (last year): 10</desc>
+        <desc id="descId">Total Stars Earned: 164, Total Commits  (last year) : 1745, Total PRs: 287, Total Issues: 63, Contributed to (last year): 10</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 27.423343927382792;
+        stroke-dashoffset: 27.38378886097147;
       }
     }
   
